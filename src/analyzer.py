@@ -119,7 +119,7 @@ class LLMReviewAnalyzer(BaseReviewAnalyzer):
         "retraso grave o solicitud de devolución/reclamo."
     )
 
-    def __init__(self, model: str = "gemini-2.5-flash", api_key: str | None = None) -> None:
+    def __init__(self, model: str = "gemini-3.5-flash-lite", api_key: str | None = None) -> None:
         resolved_key = api_key or os.getenv("GEMINI_API_KEY") or os.getenv("LLM_API_KEY")
         if not resolved_key:
             raise ValueError(
