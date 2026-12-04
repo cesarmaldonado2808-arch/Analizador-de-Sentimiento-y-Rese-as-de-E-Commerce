@@ -33,8 +33,7 @@ ecommerce-review-analyzer/
 
 1. **Clonar el repositorio y entrar al directorio:**
    ```bash
-   git clone [https://github.com/TU_USUARIO/ecommerce-review-analyzer.git](https://github.com/TU_USUARIO/ecommerce-review-analyzer.git)
-   cd ecommerce-review-analyzer
+   https://github.com/cesarmaldonado2808-arch/Analizador-de-Sentimiento-y-Rese-as-de-E-Commerce.git
    ```
 
 2. **Crear y activar el entorno virtual:**
