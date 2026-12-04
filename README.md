@@ -63,3 +63,15 @@ ecommerce-review-analyzer/
    ```
 
 El reporte resultante se genera en `output/report.json`.
+
+## Abrir la interfaz web (`index.html`)
+
+La interfaz se encuentra en `app/static/index.html` y se sirve desde FastAPI en la ruta raíz (`GET /`).
+
+1. Levanta el contenedor en PowerShell (desde `Analizador-de-Sentimiento-y-Rese-as-de-E-Commerce`):
+   ```powershell
+   docker build -t api-ia-proyecto .
+   docker run -d --name mi-servidor-ia -p 8000:8000 --env-file .env api-ia-proyecto
+
+El link de entrada
+[http://127.0.0.1:8000/](http://127.0.0.1:8000/)
